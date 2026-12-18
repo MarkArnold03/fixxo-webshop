@@ -1,0 +1,78 @@
+// Offer panel next to a grid of product cards (New Products, Popular Products)
+.product-offer {
+    margin-top: 40px;
+
+    .title {
+        @include section-title;
+    }
+
+    .layout {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+        @include lg {
+            grid-template-columns: 1fr 2fr;
+        }
+    }
+
+    .offer-panel {
+        @include content-center;
+        flex-direction: column;
+        padding: 60px 20px;
+        min-height: 420px;
+
+        @include lg {
+            align-self: start;
+            position: sticky;
+            top: 20px;
+        }
+        background-color: $color-light-3;
+        outline: 10px solid $color-theme;
+        outline-offset: -20px;
+        text-align: center;
+
+        .offer-label {
+            @include font-title-3;
+            text-transform: uppercase;
+            margin-bottom: 0.5em;
+        }
+
+        .offer-price {
+            @include font-title-1;
+            margin-bottom: 0.8em;
+        }
+
+        .btn-theme {
+            padding: 20px 60px;
+        }
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+        @include md {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        @include xl {
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+    }
+
+    &.reverse {
+        .layout {
+            @include lg {
+                grid-template-columns: 2fr 1fr;
+            }
+        }
+
+        .offer-panel {
+            @include lg {
+                order: 2;
+            }
+        }
+    }
+}

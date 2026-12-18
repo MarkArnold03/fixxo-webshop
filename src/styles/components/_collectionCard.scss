@@ -1,0 +1,91 @@
+// Product card, used by the collection grid and the product offer sections
+.collection-card {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+
+    @include md {
+        width: 100%;
+    }
+
+    .image-section {
+        position: relative;
+
+        img {
+            width: 100%;
+            object-fit: cover;
+            height: 270px;
+        }
+
+        .icons {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+
+            .link {
+                @include icon-circle;
+                margin-left: 1rem;
+                margin-bottom: 0.5rem;
+                transition: background-color 0.25s, color 0.20s;
+
+                &:hover,
+                &:active {
+                    background-color: $color-dark-2;
+                    color: $color-light-1;
+                }
+            }
+        }
+
+        .btn-theme {
+            position: absolute;
+            bottom: 0px;
+            left: 0;
+            right: 0;
+            padding-left: 20px;
+            padding-right: 20px;
+            text-align: center;
+        }
+    }
+
+    @include lg {
+        .image-section {
+            .product-card {
+                opacity: 0%;
+                transition: all 0.15s;
+            }
+
+            &:hover .product-card,
+            &:focus-within .product-card {
+                opacity: 100%;
+            }
+        }
+    }
+
+    .body-section {
+        text-align: center;
+
+        .body-category {
+            font-size: 16px;
+            font-weight: $font-weight-medium;
+            color: $color-dark-3;
+            margin-top: 15px;
+        }
+
+        .body-title {
+            font-size: 20px;
+            font-weight: $font-weight-bold;
+        }
+
+        .body-rating {
+            color: $color-theme;
+            font-size: 20px;
+        }
+
+        .body-price {
+            font-size: 22px;
+            font-weight: $font-weight-bold;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+    }
+}

@@ -4,13 +4,12 @@ import CollectionGrid from '../components/CollectionGrid'
 import EndPart from '../components/EndPart'
 import Footer from '../components/Footer'
 import Header from '../components/Header'
-import LatestProducts from '../components/LatestProducts'
 import Middlepart from '../components/Middlepart'
-import PopularProducts from '../components/PopularProducts'
+import ProductOffer from '../components/ProductOffer'
 import Showcase from '../components/Showcase'
 
 const Home = () => {
-  const { featured, getFeaturedAsync, getLatestAsync, getPopularAsync } = useProductContext()
+  const { featured, latest, popular, getFeaturedAsync, getLatestAsync, getPopularAsync } = useProductContext()
 
   useEffect(() => {
     getFeaturedAsync()
@@ -25,8 +24,8 @@ const Home = () => {
       <Showcase />
       <CollectionGrid title="Featured Products" items={featured} />
       <Middlepart />
-      <LatestProducts title="New Products" />
-      <PopularProducts title="Popular Products" />
+      <ProductOffer title="New Products" items={latest} />
+      <ProductOffer title="Popular Products" items={popular} reverse />
       <EndPart />
       <Footer />
     </>
