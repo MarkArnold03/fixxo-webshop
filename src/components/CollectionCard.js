@@ -2,7 +2,6 @@ import React from 'react'
 import { NavLink } from 'react-router-dom'
 import StarRating from './StarRating'
 
-
 const CollectionCard = ({ item }) => {
     return (
         <div className="collection-card">
@@ -10,11 +9,11 @@ const CollectionCard = ({ item }) => {
                 <img src={item.imageUrl} alt={item.name} />
                 <div className="product-card">
                     <nav className="icons">
-                        <a className="link" href="#"><i className="fa-regular fa-code-compare"></i></a>
-                        <a className="link" href="#"><i className="fa-regular fa-heart"></i></a>
-                        <a className="link" href="#"><i className="fa-regular fa-bag-shopping"></i></a>
+                        <NavLink className="link" to="/compare"><i className="fa-solid fa-code-compare"></i></NavLink>
+                        <NavLink className="link" to="/favorites"><i className="fa-regular fa-heart"></i></NavLink>
+                        <NavLink className="link" to="/cart"><i className="fa-solid fa-bag-shopping"></i></NavLink>
                     </nav>
-                    <NavLink className="btn-theme" to="/products/">QUICK VIEW</NavLink>
+                    <NavLink className="btn-theme" to="/products">QUICK VIEW</NavLink>
                 </div>
             </div>
             <div className="body-section">

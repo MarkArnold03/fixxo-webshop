@@ -1,70 +1,49 @@
-# Getting Started with Create React App
+# Fixxo Webshop
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An e-commerce front end built in React during my .NET developer programme at KYH (2023).
 
-## Available Scripts
+![Fixxo start page](docs/screenshot.png)
 
-In the project directory, you can run:
+Live demo: [markarnold03.github.io/fixxo-webshop](https://markarnold03.github.io/fixxo-webshop) _(link goes live after the first deploy)_
 
-### `npm start`
+## Tech stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React 18 (Create React App)
+- React Router 6
+- React Context for product state
+- SCSS with variables, mixins and one partial per component
+- Bootstrap 5 and Font Awesome (from CDN)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+- Start page with a hero banner, featured products, an offer section, and new and popular product lists
+- Product cards showing category, name, star rating and price
+- Products page listing the full catalogue
+- Contact page with an embedded Google Map and a contact form that validates name, email and comment as you type, then posts to an API
+- Header with a menu toggle for small screens
+- Products are fetched from a REST API by category (featured, new, popular, all)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## About the product data
 
-### `npm run build`
+The app was built against a course API (`kyh-net22.azurewebsites.net`) that is no longer online. If the API can't be reached, the app falls back to local sample products in `src/data/products.js`. Their names match the product images; categories, prices and ratings are placeholders. The contact form still posts to the old API, so it won't submit successfully.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Run locally
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Tested with Node.js 22.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+git clone https://github.com/markarnold03/fixxo-webshop.git
+cd fixxo-webshop
+npm install
+npm start
+```
 
-### `npm run eject`
+The app opens at http://localhost:3000/fixxo-webshop.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Deploy
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm run deploy
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This builds the app and publishes the `build` folder to the `gh-pages` branch.

@@ -28,9 +28,8 @@ const ContactForm = () => {
   }
 
   const onChangeHandler = (e) => {
-    const {id, value, required} = e.target
+    const {id, value} = e.target
     setForm(current => ({...current, [id]: value}))
-
 
     switch(id) {
       case 'name':
@@ -43,6 +42,9 @@ const ContactForm = () => {
 
       case 'comments':
         validateComments(e.target.value)
+        break;
+
+      default:
         break;
     }
   }
@@ -62,14 +64,12 @@ const ContactForm = () => {
         })
 
         if (res.status === 200) {
-          console.log('förfrågan har skickats.')
           setForm(defaultValues)
           setErrors(defaultValues)
         }
       } 
     }
   }
-
 
   return (
     <section className="contact-form">

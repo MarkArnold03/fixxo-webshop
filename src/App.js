@@ -1,20 +1,18 @@
-import './css/style.min.css';
-import {BrowserRouter, Routes, Route} from 'react-router-dom';
-import Home from './components/views/Home';
-import Contacts from './components/views/Contacts';
-import Products from './components/views/Products';
+import './styles/style.scss';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Home from './pages/Home';
+import Contacts from './pages/Contacts';
+import Products from './pages/Products';
 
 function App() {
   return (
-    <>
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/products" element={<Products />} />
-          <Route path="/contacts" element={<Contacts />} />
-        </Routes>
-      </BrowserRouter>
-    </>
+    <BrowserRouter basename={process.env.PUBLIC_URL}>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/products" element={<Products />} />
+        <Route path="/contacts" element={<Contacts />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

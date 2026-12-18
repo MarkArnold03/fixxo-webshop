@@ -1,6 +1,6 @@
 import React from 'react'
-import partyImage from '../../assets/images/party-style.png'
-import officeImage from '../../assets/images/office-style.png'
+import partyImage from '../assets/images/party-style.png'
+import officeImage from '../assets/images/office-style.png'
 const Middlepart = () => {
     return (
         <section className="middlecase">
@@ -17,7 +17,7 @@ const Middlepart = () => {
                     </div>
                 </div>
                 <div className=" box-3">
-                        <img src={partyImage} alt="Office Style" className="box3-image" />
+                        <img src={partyImage} alt="Party Style" className="box3-image" />
                 </div>
             </div>
 

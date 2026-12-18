@@ -1,8 +1,9 @@
 import React from 'react'
-import { useProductContext } from '../../contexts/ProductContext'
+import { NavLink } from 'react-router-dom'
+import { useProductContext } from '../contexts/ProductContext'
 import CollectionCard from './CollectionCard'
 
-const LatestProducts = () => {
+const LatestProducts = ({ title }) => {
     const {latest} = useProductContext()
   return (
     <section className="latestproducts">
@@ -10,7 +11,7 @@ const LatestProducts = () => {
         <div className="column-1">
             <div className="content">
                 <div className="title-2">2 FOR USD $29</div>
-                 <a className="btn-offer" href="#">{title}</a>
+                 <NavLink className="btn-offer" to="/products">{title}</NavLink>
             </div>
         </div>
         <div className="column-2">
