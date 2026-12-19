@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/fixxo-webshop/static/css/main.16c62d06.css",
+    "main.js": "/fixxo-webshop/static/js/main.1d615749.js",
+    "static/media/showcase-img.png": "/fixxo-webshop/static/media/showcase-img.284ad98c642f9a2fa478.png",
+    "static/media/party-style.png": "/fixxo-webshop/static/media/party-style.06d85688819be5fd5821.png",
+    "static/media/office-style.png": "/fixxo-webshop/static/media/office-style.67e757c80c6f1df4622a.png",
+    "static/media/jeans-set.png": "/fixxo-webshop/static/media/jeans-set.f7de19cefaa6401090a8.png",
+    "static/media/blue-set.png": "/fixxo-webshop/static/media/blue-set.62f57d1f1da8944036d7.png",
+    "static/media/red-bag.png": "/fixxo-webshop/static/media/red-bag.b79e4349f061e9f22f2e.png",
+    "static/media/striped-top.png": "/fixxo-webshop/static/media/striped-top.b22f72d67ccd7813885a.png",
+    "static/media/black-white-set.png": "/fixxo-webshop/static/media/black-white-set.551cc79c5c5303cfedfe.png",
+    "static/media/multicolor-tshirt.png": "/fixxo-webshop/static/media/multicolor-tshirt.9080873006f220c813ae.png",
+    "static/media/blue-jacket.png": "/fixxo-webshop/static/media/blue-jacket.e87ddd5f791e0b69a80f.png",
+    "static/media/olive-sweater.png": "/fixxo-webshop/static/media/olive-sweater.587db2d4801d2e133c85.png",
+    "static/media/white-sweater.png": "/fixxo-webshop/static/media/white-sweater.316b9aca6fde6b509903.png",
+    "static/media/brown-sweater.png": "/fixxo-webshop/static/media/brown-sweater.70f914dbdf170c68035c.png",
+    "static/media/red-dress.png": "/fixxo-webshop/static/media/red-dress.95a8af0784e45a5a4229.png",
+    "static/media/blue-tshirt.png": "/fixxo-webshop/static/media/blue-tshirt.88f4ce7637e2afb16bd1.png",
+    "static/media/brown-watch.png": "/fixxo-webshop/static/media/brown-watch.27f247f15bf90d89e608.png",
+    "static/media/black-set.png": "/fixxo-webshop/static/media/black-set.72e9ba96daa4e20dab9a.png",
+    "static/media/winter-boots.png": "/fixxo-webshop/static/media/winter-boots.37af1e499e08f3779ae9.png",
+    "static/media/jeans-dress.png": "/fixxo-webshop/static/media/jeans-dress.75303915567f76d5ee20.png",
+    "static/media/black-dress.png": "/fixxo-webshop/static/media/black-dress.46095e51569d5a1c4126.png",
+    "static/media/chrome-shoe.png": "/fixxo-webshop/static/media/chrome-shoe.955f83b8af5c0e4cb7ad.png",
+    "static/media/purple-bag.png": "/fixxo-webshop/static/media/purple-bag.09564ec07314047bb70f.png",
+    "static/media/gray-tshirt.png": "/fixxo-webshop/static/media/gray-tshirt.c992a0c04fa33b7546aa.png",
+    "static/media/black-coat.png": "/fixxo-webshop/static/media/black-coat.949d471825de5ecf1c8c.png",
+    "static/media/striped-pants.png": "/fixxo-webshop/static/media/striped-pants.857b130ae86f8152e549.png",
+    "index.html": "/fixxo-webshop/index.html",
+    "main.16c62d06.css.map": "/fixxo-webshop/static/css/main.16c62d06.css.map",
+    "main.1d615749.js.map": "/fixxo-webshop/static/js/main.1d615749.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16c62d06.css",
+    "static/js/main.1d615749.js"
+  ]
+}
